@@ -1,11 +1,9 @@
 CXX = g++
-CXXFLAGS = -Wall -g -std=c++11
-
+CXXFLAGS = -std=c++11 -Wall -Wextra -g
 TARGET = proj4
 
 SRCS = proj4.cpp Game.cpp Ship.cpp Planet.cpp Item.cpp \
        Armor.cpp Engine.cpp Weapon.cpp Gas.cpp Mining.cpp Enemy.cpp
-
 HEADERS = $(wildcard *.h)
 
 .PHONY: all run clean
